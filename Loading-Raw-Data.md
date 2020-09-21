@@ -119,7 +119,7 @@ Lastly, the time stamps are natively stored with poor precision. If necessary, t
 The new loader class with the modified `_reformat` method looks like this:
 
 ```python
-import mrirecon as mr
+import mrrecon as mr
 
 class Flow4DLoader(mr.data.reader.DataLoader):  # Inherits methods from original DataLoader
     def _reformat(self):  # Overrides old method
