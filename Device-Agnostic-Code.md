@@ -59,7 +59,7 @@ def sum(array):
 
 ## Multi-GPU Management
 
-When multiple GPUs are available, which GPU new arrays should be created on must be specified. Otherwise new arrays are created on the default GPU. The GPU is specified using a context manager, as shown below.
+When multiple GPUs are available, which GPU new arrays should be created on must be specified. Otherwise new arrays are created on the default GPU. The GPU to be used is specified using a context manager, as shown below.
 
 ```python
 import sigpy as sp
