@@ -67,7 +67,7 @@ It is often necessary to adjust `DataLoader` for new sequences with different da
 The original `DataLoader` class was written to reformat 2D radial phase contrast data. To modify the data reformatting step for radial 4D flow data, inherit `DataLoader` and override the `_reformat` method.
 
 ```python
-import mrirecon as mr
+import mrrecon as mr
 
 class Flow4DLoader(mr.data.reader.DataLoader):  # Inherits methods from original DataLoader
     def _reformat(self):  # Overrides old method
