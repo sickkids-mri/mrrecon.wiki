@@ -4,20 +4,20 @@
 
 ## Basic Usage
 
-The `mrirecon.data.reader.DataLoader` class can be used to load raw data.
+The `mrrecon.data.reader.DataLoader` class can be used to load raw data.
 
 ```python
-from mrirecon.data.reader import DataLoader
+from mrrecon.data.reader import DataLoader
 
 filename = '/home/user/mrirawdata.dat'
 
 data = DataLoader(filename).run()
 ```
 
-This returns a dictionary `data` containing k-space data, calibration data, and other parameters relevant for image reconstruction. To print a short summary of the items in `data`, the `mrirecon.data.reader.print_dict_summary` function can be used.
+This returns a dictionary `data` containing k-space data, calibration data, and other parameters relevant for image reconstruction. To print a short summary of the items in `data`, the `mrrecon.data.reader.print_dict_summary` function can be used.
 
 ```python
-from mrirecon.data.reader import print_dict_summary
+from mrrecon.data.reader import print_dict_summary
 
 print_dict_summary(data)
 ```
