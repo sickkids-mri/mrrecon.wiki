@@ -4,7 +4,7 @@ This repository depends on [twixtools](https://github.com/mrphysics-bonn/twixtoo
 - [Install CuPy](#install-cupy)
 - [Install SigPy](#install-sigpy)
 - [Install twixtools](#install-twixtools)
-- [Install python-common](#install-python-common)
+- [Install mrrecon](#install-mrrecon)
 - [Install Linters](#install-linters)
 
 ## Running on HPF
