@@ -1,4 +1,4 @@
-It is necessary to perform computationally expensive image reconstructions using the GPU. For completeness, the same functions should also be able to run on the CPU. Basically, NumPy arrays are used when computation on the CPU is desired, and CuPy arrays are used when computation on the GPU is desired. Device agnosticism is possible because NumPy and CuPy have near identical interfaces.
+It is necessary to perform computationally expensive image reconstructions using the GPU. For completeness, the same functions should also be able to run on the CPU. Basically, NumPy arrays are used when computation on the CPU is desired, and CuPy arrays are used when computation on the GPU is desired. Device agnosticism is possible because NumPy and CuPy have nearly identical interfaces.
 
 ## The 'xp' Module
 When writing device agnostic code, instead of using `np` to refer to the NumPy module and `cp` to refer to the CuPy module, the name `xp` is used to refer to either module, where the value for `xp` is determined at runtime. 
